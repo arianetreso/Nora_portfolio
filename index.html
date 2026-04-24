@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        body{
+            margin: 0;
+            background: #eef2f3;
+            font-family: 'Segoe UI', Arial;
+        }
+
+        /* NAVBAR */
+        .navbar{
+            background:#4a90e2;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top:0;
+            z-index: 1000;
+        }
+
+        .navbar a{
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover{
+            background: white;
+            color:#4a90e2;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        html{
+            scroll-behavior: smooth;
+        }
+
+        /* PROFILE CARD */
+        .card{
+            background: white;
+            padding: 20px;
+            margin: 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-5px);
+        }
+
+        /* GRID LAYOUT */
+        .day{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .day .card{
+            width: 250px;
+        }
+
+        /* PROFILE IMAGE */
+        .profile-img{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid #4a90e2;
+        }
+
+        img{
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        h1{
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        p{
+            color: #555;
+            font-size: 14px;
+        }
+
+        /* BUTTON */
+        a.button{
+            display: inline-block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: white;
+            background: #4a90e2;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        a.button:hover{
+            background: #2f6fc2;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#week1">Week 1</a>
+        <a href="#week2">Week 2</a>
+        <a href="#week3">Week 3</a>
+    </nav>
+
+    <!-- HOME -->
+    <div class="card" id="home">
+        <img src="1000000834.jpg" class="profile-img">
+        <h2>IGIHOZO NORA TRESOR ARIANE</h2>
+        <p>I am Nora, student in Lycee de Nyanza.  
+        This web page shows my internship journey at SANTECH.</p>
+        <a href="tel:+250792756414" class="button">Contact Me</a>
+    </div>
+
+    <!-- WEEK 1 -->
+    <h1 id="week1">Week 1</h1>
+    <div class="day">
+        <div class="card">
+            <h3>Day 1</h3>
+            <p>Installed simulation tools</p>
+        </div>
+
+        <div class="card">
+            <h3>Day 2</h3>
+            <p>Day to remember</p>
+        </div>
+
+        <div class="card">
+            <img src="day3.png">
+            <h3>Day 3</h3>
+            <p> we built Traffic Light system using LEDs</p>
+        </div>
+
+        <div class="card">
+            <img src="day.jpg">
+            <h3>Day 4</h3>
+            <p>we built Traffic Light with LCD</p>
+        </div>
+
+        <div class="card">
+            <img src="download.jpg">
+            <h3>Day 5</h3>
+            <p>we make a system to detect if there is someone near using Ultrasonic + LCD + buzzer project</p>
+        </div>
+    </div>
+
+    <!-- WEEK 2 -->
+    <h1 id="week2">Week 2</h1>
+    <div class="day">
+        <div class="card">
+            <img src="images.jpg">
+            <h3>Day 1</h3>
+            <p>we made  smart door using keypad & servo</p>
+        </div>
+
+        <div class="card">
+            <img src="unnamed.png">
+            <h3>Day 2</h3>
+            <p>we make which will sense whether the temperature increases or decreases DHT temperature sensor + LCD</p>
+        </div>
+
+        <div class="card">
+            <img src="t.jpeg">
+            <h3>Day 3</h3>
+            <p>we built Smart irrigation system</p>
+        </div>
+
+        <div class="card">
+            <img src="1000031974.jpg">
+            <h3>Day 4</h3>
+            <p>We created  Blynk dashboard</p>
+        </div>
+
+        <div class="card">
+            <img src="day 5.png">
+            <h3>Day 5</h3>
+            <p>ESP32 smart irrigation</p>
+        </div>
+    </div>
+
+    <!-- WEEK 3 -->
+    <h1 id="week3">Week 3</h1>
+    <div class="day">
+        <div class="card">
+            <h3>Day 1</h3>
+            <p>we  Connected irrigation to Blynk</p>
+        </div>
+
+        <div class="card">
+             <img src="day2.jpg">
+            <h3>Day 2</h3>
+            <p>we created web pages using HTML images & links</p>
+        </div>
+
+        <div class="card">
+             <img src="day3.png">
+            <h3>Day 3</h3>
+            <p>CSS styling using vs code or notepad</p>
+        </div>
+    </div>
+
+</body>
+</html>
